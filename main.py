@@ -8,9 +8,9 @@ Deterministic: no network, no randomness, no file reads outside the repo.
 import os
 
 TEXT = (
-    "Electric toothbrush, 2026: a handle that vibrated for exactly two minutes, "
-    "because its owner, having bought a machine to brush for them, could still "
-    "not be trusted to count that long."
+    "Electric toothbrush, 2026: a handle that buzzed every thirty seconds and "
+    "stopped dead at two minutes, because its owner, having bought a machine "
+    "to brush for them, could not be trusted to count that far."
 )
 
 
